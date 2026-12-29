@@ -112,9 +112,19 @@ h1 em, .contact h2 em { color: var(--coral); font-style: italic; font-weight: 70
 .project-preview { height: 420px; display: grid; place-items: center; overflow: hidden; }
 .preview-estate { background: #d8d4c8; }
 .preview-birthday { background: #b9d1c1; }
+.preview-heart { background: #ead8d2; }
 .mock-window { width: 72%; height: 62%; padding: 16px; background: #f5f1e8; border: 8px solid #4b4845; border-radius: 4px; box-shadow: 16px 16px 0 rgba(29,27,32,.12); }
 .mock-window > span { display: inline-block; width: 7px; height: 7px; margin-right: 3px; border-radius: 50%; background: #9d9b94; }
 .mock-block { height: 74%; margin-top: 14px; background: linear-gradient(135deg, #dfad45 0 38%, #8c9c78 38% 100%); }
+.model-panel { width: min(76%, 460px); padding: 24px; background: #fbfaf7; box-shadow: 16px 16px 0 rgba(29,27,32,.1); }
+.model-label, .model-caption { display: flex; justify-content: space-between; align-items: center; }
+.model-label { color: #858087; font-size: 10px; font-weight: 700; letter-spacing: 1.4px; }
+.model-label span:last-child { color: var(--coral); }
+.ecg-line { display: block; width: 100%; margin: 22px 0; overflow: visible; }
+.ecg-line path { fill: none; stroke: var(--coral); stroke-linecap: round; stroke-linejoin: round; stroke-width: 5; }
+.model-caption { align-items: flex-start; flex-direction: column; gap: 6px; border-top: 1px solid var(--line); padding-top: 16px; }
+.model-caption span { color: #858087; font-size: 10px; font-weight: 700; letter-spacing: 1.4px; }
+.model-caption strong { font-family: "Manrope", sans-serif; font-size: 18px; }
 .cake { position: relative; width: 230px; height: 260px; }
 .cake-base { position: absolute; width: 210px; height: 130px; bottom: 0; left: 10px; border-radius: 12px 12px 30px 30px; background: #f1d2b4; }
 .cake-top { position: absolute; z-index: 2; width: 170px; height: 70px; bottom: 105px; left: 30px; border-radius: 50%; background: #fff5df; box-shadow: inset 0 -15px 0 #e8a1a1; }

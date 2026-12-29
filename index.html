@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Durga Bhavani - Frontend Developer portfolio" />
+    <title>Durga Bhavani | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%231d1b20%22/><text x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2250%22 font-family=%22Arial%22 font-weight=%22700%22 fill=%22%23ee6b4d%22>DB</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Home">DB<span>.</span></a>
+      <button class="menu-button" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Frontend Developer</p>
+          <h1>Creating digital<br />experiences that <em>feel alive.</em></h1>
+          <p class="intro">I build clean, responsive, and thoughtful websites that turn ideas into memorable user experiences.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View my work <span>↗</span></a>
+            <a class="text-link" href="#contact">Let’s connect <span>→</span></a>
+          </div>
+        </div>
+        <div class="hero-art reveal" aria-label="Decorative portrait artwork">
+          <div class="sun"></div>
+          <div class="portrait">
+            <div class="portrait-head"><div class="face"></div></div>
+            <div class="portrait-body"></div>
+          </div>
+          <div class="art-note">Based in India<br /><span>Available for work</span></div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About me</p>
+          <h2>Design-minded.<br />Code-driven.</h2>
+        </div>
+        <div class="about-copy reveal">
+          <p>I am a frontend developer focused on crafting accessible and engaging web experiences. I enjoy working at the intersection of design and technology.</p>
+          <div class="skills" aria-label="Skills">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive Design</span><span>Git & GitHub</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <div class="projects-header reveal">
+          <div>
+            <p class="eyebrow">Selected work</p>
+            <h2>Projects</h2>
+          </div>
+          <a class="text-link" href="https://github.com/durgabhavani25-2520" target="_blank" rel="noreferrer">View GitHub <span>↗</span></a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-preview preview-estate">
+              <div class="mock-window"><span></span><span></span><span></span><div class="mock-block"></div></div>
+            </div>
+            <div class="project-meta">
+              <div><p>Web development</p><h3>Estate Demo</h3></div>
+              <a href="https://github.com/durgabhavani25-2520/Estate-demo" target="_blank" rel="noreferrer" aria-label="Open Estate Demo on GitHub">↗</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-preview preview-birthday">
+              <div class="cake"><div class="cake-candle"></div><div class="cake-top"></div><div class="cake-base"></div></div>
+            </div>
+            <div class="project-meta">
+              <div><p>Interactive website</p><h3>Birthday</h3></div>
+              <a href="https://github.com/durgabhavani25-2520/Birthday" target="_blank" rel="noreferrer" aria-label="Open Birthday project on GitHub">↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="reveal">
+          <p class="eyebrow">Get in touch</p>
+          <h2>Have a project in mind?<br /><em>Let’s make it happen.</em></h2>
+        </div>
+        <a class="contact-link reveal" href="https://github.com/durgabhavani25-2520" target="_blank" rel="noreferrer">
+          <span>github.com/durgabhavani25-2520</span>
+          <span>↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Durga Bhavani</p>
+      <div><a href="https://github.com/durgabhavani25-2520" target="_blank" rel="noreferrer">GitHub</a><a href="#home">Back to top ↑</a></div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -112,7 +112,7 @@ h1 em, .contact h2 em { color: var(--coral); font-style: italic; font-weight: 70
 .project-preview { height: 420px; display: grid; place-items: center; overflow: hidden; }
 .preview-estate { background: #d8d4c8; }
 .preview-birthday { background: #b9d1c1; }
-.preview-heart { background: #ead8d2; }
+.preview-heart { background: #172238; }
 .mock-window { width: 72%; height: 62%; padding: 16px; background: #f5f1e8; border: 8px solid #4b4845; border-radius: 4px; box-shadow: 16px 16px 0 rgba(29,27,32,.12); }
 .mock-window > span { display: inline-block; width: 7px; height: 7px; margin-right: 3px; border-radius: 50%; background: #9d9b94; }
 .mock-block { height: 74%; margin-top: 14px; background: linear-gradient(135deg, #dfad45 0 38%, #8c9c78 38% 100%); }
@@ -135,6 +135,13 @@ h1 em, .contact h2 em { color: var(--coral); font-style: italic; font-weight: 70
 .project-meta h3 { margin: 0; font-size: 22px; }
 .project-meta a { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; transition: .2s; }
 .project-meta a:hover { background: var(--ink); color: white; }
+.project-detail { padding: 18px 4px 0; }
+.project-description { margin: 0 0 20px; color: #68636b; font-size: 14px; line-height: 1.7; }
+.project-description code { padding: 2px 5px; background: var(--cream); border-radius: 3px; font-size: .9em; }
+.detail-label { margin: 0 0 10px; text-transform: uppercase; letter-spacing: 1.5px; font-size: 10px; font-weight: 700; }
+.model-tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0; list-style: none; }
+.model-tags li { padding: 6px 9px; border: 1px solid var(--line); border-radius: 999px; color: #68636b; font-size: 11px; }
+.report-note { margin: 18px 0 0; padding-left: 12px; border-left: 2px solid var(--gold); color: #77717a; font-size: 11px; line-height: 1.6; }
 
 .contact { background: var(--ink); color: white; padding: 100px max(32px, calc((100% - 1176px) / 2)); }
 .contact h2 { max-width: 900px; margin: 0 0 70px; font-size: clamp(44px, 6vw, 78px); line-height: 1.05; letter-spacing: -4px; }
